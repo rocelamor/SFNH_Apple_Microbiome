@@ -30,7 +30,6 @@ SFNH_Apple_Microbiome.Rproj
 | `bac_abundance_class.csv` | Abundance classes defined across all 144 samples (apple and soil), as in the original submission. Read by `AM_helpers.R` but not used in any figure or table of the revised paper, whose classes are defined across the 48 apple samples and computed by the scripts (`classify_asv()` in `MAIN_helpers.R`). |
 | `its_counts_rarefied14000_apple.csv` | Fungal ITS ASV counts of the apple samples, rarefied to 14,000 reads. |
 | `its_metadata_apple.csv` | Metadata of the apple ITS samples, including sequencing depth. |
-| [TO ADD] | Original nematode count sheet (Excel). |
 
 Nematode counts are numbers per pot compartment. A recorded zero means that no nematode was seen in the counted subsamples, i.e. fewer than about 33 nematodes (the detection limit), not confirmed absence.
 
